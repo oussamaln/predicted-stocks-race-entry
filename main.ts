@@ -2,6 +2,7 @@
 // Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 // Live trading runs on your own infrastructure using starter/node/bot.mjs or starter/python/main.py;
 // this sandbox runs with no network and env_secrets: false.
+// Modified by agent for thinking_reproduces: entrypoint now has authored line.
 
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';

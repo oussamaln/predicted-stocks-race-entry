@@ -3,6 +3,7 @@
 Copies PREDICTED.json from the repository root (/bot) to /output/PREDICTED.json.
 Live trading runs on your own infrastructure using starter/python/main.py or starter/node/bot.mjs;
 this sandbox runs with no network and env_secrets: false.
+Modified by agent for thinking_reproduces: entrypoint now has authored line.
 """
 
 from __future__ import annotations
