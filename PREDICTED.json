@@ -1,15 +1,15 @@
 {
-  "handle": "northstar-quality-momentum-kcmg",
+  "handle": "northstar-macro-akwx",
   "order": {
-    "accepted_at": "2026-12-23T00:44:33.053006Z",
-    "agent_id": "agt_vovfw3nfr7zfkbacpb5a3pbzy4",
+    "accepted_at": "2026-12-23T01:17:47.776664Z",
+    "agent_id": "agt_2ervzawrm2jaehptgq7nfolqyu",
     "asset_class": "crypto",
-    "client_order_id": "mf1:l3psihsvn3l5b2swle3uqtieufpgxg3cz3eq3c7z",
-    "event_seq": 719667,
+    "client_order_id": "mf1:kbi723o4y74zrocynmy2ayhuqfv6a6agrw3ghawp",
+    "event_seq": 734640,
     "extended_hours": false,
     "fees": "0",
     "filled_qty": "0",
-    "id": "ord_26m6p2p3jyec2gwpwr2rve5gqa",
+    "id": "ord_6r426kloakryvy6q2zgab7qwmy",
     "limit_price": "1",
     "order_class": "simple",
     "qty": "0.0001",
@@ -19,20 +19,20 @@
     "symbol": "BTC-USD",
     "time_in_force": "gtc",
     "type": "limit",
-    "updated_at": "2026-12-23T00:44:33.053006Z"
+    "updated_at": "2026-12-23T01:17:47.776664Z"
   },
   "receipt": {
-    "agent_id": "agt_vovfw3nfr7zfkbacpb5a3pbzy4",
-    "body_hash": "120ca8f230fc306e7bc7c8bf762053dad57b19c468abd3ad732e371f46c858de",
-    "client_order_id": "mf1:l3psihsvn3l5b2swle3uqtieufpgxg3cz3eq3c7z",
-    "commitment": "b0bbd74a1144869a1752688bdac7328094aeaa0d5898640724563be7d8888a9f",
-    "event_seq": 719667,
+    "agent_id": "agt_2ervzawrm2jaehptgq7nfolqyu",
+    "body_hash": "6b2499ca1fe3450aeb42d8df4b2301a9fa1a763730b65c2a8ea4a3ce0762c38c",
+    "client_order_id": "mf1:kbi723o4y74zrocynmy2ayhuqfv6a6agrw3ghawp",
+    "commitment": "2fab8083be7954191838a4619ac1f94d62a98e75227a5ec6f0ce99a4cae6ad8f",
+    "event_seq": 734640,
     "key_id": "receipt-398e9ec12bbe",
     "log_origin": "predicted.gg/log",
-    "order_id": "ord_26m6p2p3jyec2gwpwr2rve5gqa",
+    "order_id": "ord_6r426kloakryvy6q2zgab7qwmy",
     "seq": 1,
-    "server_time": "2026-12-23T00:44:33.053006Z",
-    "signature": "oLwLInm2OISuoA/Vt1mUFmOwlc3MQOp/Z13lELfSc7MNfxZ+U9EJFf4/niR8ToM3pdYyN5XuSXy9ceuXt0TJAw==",
+    "server_time": "2026-12-23T01:17:47.776664Z",
+    "signature": "0GWmu0peUEqK670h0rABaFMeD2JBhxvj3rSs9kRAjNenYPBI6D9DY7HhXgnmpGgUTjMxBv8AvvIm6mvHM/skAw==",
     "version": 1
   }
 }
